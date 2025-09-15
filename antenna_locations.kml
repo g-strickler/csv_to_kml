@@ -1,0 +1,1606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Sites</name>
+    
+        <Placemark>
+            <name>PT_24_ABJ_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5543.94 ft MSL<br/>
+                <b>Antenna Height:</b> 25,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.4,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_ABJ_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5051.68 ft MSL<br/>
+                <b>Antenna Height:</b> 25,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_ABJ_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4988.89 ft MSL<br/>
+                <b>Antenna Height:</b> 25,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.4,33.538333333333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_ABJ_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4674.24 ft MSL<br/>
+                <b>Antenna Height:</b> 25,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.538333333333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx01</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5245.28 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.733305,33.8495,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx02</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5245.28 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.733305,33.8495,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx03</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 8817.56 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.53291666666667,33.29833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx04</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 8817.56 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.53291666666667,33.29833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx05</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 8817.56 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.53291666666667,33.29833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx06</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7787.96 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.35633333333334,33.73383333333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Cx07</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7787.96 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.35633333333334,33.73383333333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5576.67 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5051.68 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4604.98 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5169.85 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex01_A ‡‡ </name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5081.18 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.66538333333334,33.82351666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex02_A ‡‡ </name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4588.65 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.61422221666666,33.54569443333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex03_A ‡‡ </name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4660.93 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.57616666666667,33.679527783333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex01_B §§</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5081.18 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.66538333333334,33.82351666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex02_B §§</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4588.65 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.61422221666666,33.54569443333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex03_B §§</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4660.93 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.57616666666667,33.679527783333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Ex04_B §§</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5025.25 ft MSL<br/>
+                <b>Antenna Height:</b> 6
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.48666666666666,33.78722221666666,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Hx01</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4841.65 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.64425,33.8077,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Hx02</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4854.41 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47916666666667,33.67261666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Hx03</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5195.54 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.43833333333333,33.57491666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Hx04</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4808.19 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.51433333333334,33.5408,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Hx05</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4854.41 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47916666666667,33.67261666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Juggernaut_01</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4841.65 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.64425,33.8077,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Juggernaut_02</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5195.54 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.43833333333333,33.57491666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_HiPt</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7157.28 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47083333333333,33.517833333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5452.07 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5176.37 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4604.98 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5169.85 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx01</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5146.84 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.82405,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx02</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4684.14 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.643299999999996,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx03</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4743.23 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.70795,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx04</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4776.06 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.751866666666665,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx05</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4943.41 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.792116666666665,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx06</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4999.2 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.400983333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx07</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4720.25 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.44233333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx08</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4657.81 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.50338333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx09</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4644.76 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.6255,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx10</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4638.16 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.55615,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx11</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5166.53 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.7243,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx12</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5186.21 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.71715,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx13</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5219.01 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.70498333333333,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx14</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4930.27 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.65598333333334,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx15</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4844.93 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.58075,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx16</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4936.76 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.52321666666667,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx17</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5150.09 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.4704,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx18</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4825.27 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.6228,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx19</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4897.41 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.55471666666666,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx20</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5074.64 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.68028333333334,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx21</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5360.08 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.78975,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx22</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5271.41 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.758066666666664,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx23</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5366.43 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.695483333333335,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx24</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5392.63 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.67293333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx25</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5202.23 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.61996666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx26</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5159.45 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.55558333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx27</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5083.89 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.48875,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx28</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4860.83 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.44596666666666,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx29</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 6005.88 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.3985,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx30</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5018.32 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.5253,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx31</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5169.83 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.71768333333333,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx32</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5205.84 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.69513333333333,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx33</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5212.28 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.65965,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx34</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5523.78 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.60841666666667,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx35</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5261.1 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.54618333333333,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx36</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4870.57 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47956666666667,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx37</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5238.14 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.43905,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx38</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5014.89 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.50333333333333,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx39</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5248.07 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.57538333333333,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx40</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5274.52 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.63256666666666,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx41</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5199.22 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.67921666666666,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx42</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5251.48 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.63848333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx43</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4697.28 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.67966666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx44</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5258.44 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.44503333333333,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NRLP_Bx45</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5159.32 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.52638333333333,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx01</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5058.13 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.46216666666666,33.78825,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx02</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5021.87 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47,33.72383333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx03</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5855.12 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.4155,33.6081,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx04</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5287.35 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.43675,33.54666666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx05</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4686.93 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.58033333333333,33.50516666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx06</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4647.8 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.64471666666667,33.562416666666664,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx07</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4608.27 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.58145,33.56285,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx08</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7814.19 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.36383333333333,33.739,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx09</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7866.69 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.37078333333334,33.74936666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx10</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5192.74 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.69993333333333,33.80616666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx11</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4782.58 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.70016666666666,33.74625,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx12</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4772.66 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.563,33.79333333333334,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx13</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4998.97 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.48306666666667,33.769466666666666,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_HAB_Box_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 6097.9 ft MSL<br/>
+                <b>Antenna Height:</b> 75,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-105.53846666666666,34.49048333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_HAB_Box_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7166.73 ft MSL<br/>
+                <b>Antenna Height:</b> 75,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-107.53978333333333,34.49048333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_HAB_Box_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7459.03 ft MSL<br/>
+                <b>Antenna Height:</b> 75,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-105.53846666666666,32.81765,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_HAB_Box_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5255.55 ft MSL<br/>
+                <b>Antenna Height:</b> 75,000 (MSL)
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-107.53978333333333,32.81765,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_HiPt</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5094.1 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.45193333333333,33.723413,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5087.54 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.45211666666667,33.72431666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4723.41 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.6257,33.72431666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5051.15 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.45211666666667,33.57918333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4621.53 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.6257,33.57918333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_Bx01</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4660.99 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.6257,33.65306666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_Bx02</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5061.15 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.4519,33.65351666666667,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Nx_Box_Bx03</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4608.18 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.53338333333333,33.57918333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_Thore</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7814.19 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.36383333333333,33.739,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_HiPt</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7157.28 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47083333333333,33.517833333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5576.67 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5051.68 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4604.98 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5169.85 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_POD_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5429.29 ft MSL<br/>
+                <b>Antenna Height:</b> 10000
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_POD_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4897.48 ft MSL<br/>
+                <b>Antenna Height:</b> 10000
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_POD_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5300.72 ft MSL<br/>
+                <b>Antenna Height:</b> 10000
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_POD_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4591.9 ft MSL<br/>
+                <b>Antenna Height:</b> 10000
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4802.27 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5064.8 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.80833333333333,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4713.54 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_DPOD_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4779.28 ft MSL<br/>
+                <b>Antenna Height:</b> 200
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_HiPt</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 7157.28 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.47083333333333,33.517833333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_NE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5576.67 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_NW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5051.68 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.833333333333336,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_SE</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 4604.98 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.425,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+        <Placemark>
+            <name>PT_24_NR_SW</name>
+            <description>
+                <![CDATA[
+                <b>Terrain Height:</b> 5169.85 ft MSL<br/>
+                <b>Antenna Height:</b> 50
+                ]]>
+            </description>
+            <Point>
+                <coordinates>-106.725,33.375,0</coordinates>
+            </Point>
+        </Placemark>
+        
+  </Document>
+</kml>
